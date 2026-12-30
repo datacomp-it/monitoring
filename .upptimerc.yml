@@ -11,6 +11,9 @@ secrets:
   - NOTIFICATION_TELEGRAM_BOT_KEY
   - NOTIFICATION_TELEGRAM_CHAT_ID
 
+workflowSchedule:
+  uptime: "3-58/5 * * * *"
+
 sites:
   # =====================================
   # DATACOMP CLOUD - NAJWAZNIEJSZE USLUGI
